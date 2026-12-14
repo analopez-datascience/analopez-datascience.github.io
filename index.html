@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ana | Data Analyst & BI Analyst</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #FFFEC2;
+      color: #25251D;
+      font-family: Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+    }
+
+    main {
+      min-height: 100vh;
+      padding: 45px 8%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      margin: auto 0;
+      max-width: 850px;
+      padding: 100px 0;
+    }
+
+    .hello {
+      font-size: clamp(48px, 8vw, 90px);
+      font-weight: 700;
+      letter-spacing: -5px;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(25px, 4vw, 42px);
+      font-weight: 400;
+      letter-spacing: -1.5px;
+      margin-bottom: 28px;
+    }
+
+    .description {
+      color: #555541;
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 550px;
+    }
+
+    .skills {
+      margin-top: 25px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      line-height: 2;
+      color: #555541;
+    }
+
+    .links {
+      display: flex;
+      gap: 15px;
+      margin-top: 40px;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: #FFFEC2;
+      background: #25251D;
+      padding: 14px 25px;
+      border-radius: 30px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background: #555541;
+      transform: translateY(-3px);
+    }
+
+    .links a.linkedin {
+      background: transparent;
+      color: #25251D;
+      border: 1px solid #25251D;
+    }
+
+    .links a.linkedin:hover {
+      background: #25251D;
+      color: #FFFEC2;
+    }
+
+    footer {
+      border-top: 1px solid #C9C78E;
+      padding-top: 20px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #555541;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 30px 7%;
+      }
+
+      .hello {
+        letter-spacing: -3px;
+      }
+
+      .links {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <header>
+      <span>PORTFOLIO · 2026</span>
+      <span>BARCELONA, SPAIN</span>
+    </header>
+
+    <section class="hero">
+
+      <h1 class="hello">Hello, I'm Ana.</h1>
+
+      <h2>Data Analyst & BI Analyst</h2>
+
+      <p class="description">
+        Turning data into insights and insights into
+        better decisions.
+
+        Passionate about data analysis, business
+        intelligence and data visualization.
+      </p>
+
+      <p class="skills">
+        SQL · PYTHON · TABLEAU · POWER BI · SNOWFLAKE
+      </p>
+
+      <div class="links">
+
+        <a href="https://github.com/analopez-datascience"
+           target="_blank">
+          GitHub ↗
+        </a>
+
+        <a href="https://linkedin.com/in/analopezanalistadigital/"
+           target="_blank"
+           class="linkedin">
+          LinkedIn ↗
+        </a>
+
+      </div>
+
+    </section>
+
+    <footer>
+      DATA ANALYSIS · BUSINESS INTELLIGENCE · DATA VISUALIZATION
+    </footer>
+
+  </main>
+
+</body>
+</html>
